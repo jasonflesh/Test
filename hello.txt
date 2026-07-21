@@ -3,3 +3,4 @@ This is a Git test
 
 
 Add 1 more line
+This is new line for branch_B
